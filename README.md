@@ -36,6 +36,10 @@ python scripts/visualtools.py generate --model qwen_image_21_serv11   --prompt '
 
 这里是经过筛选的对外版本。本地总库仍保留完整历史、运维记录和私人实验；不会把本地目录、私网地址、凭证、私人肖像 LoRA、训练集或原始聊天日志同步到这里。发布采用白名单文件导出，不复制总库 Git 历史。
 
+## 附带 skill：visual-demo-making（软件演示录制）
+
+[`visual-demo-making/`](visual-demo-making/SKILL.md) 是另一个独立 skill，用来录软件 demo / 教程视频（Photoshop、Excel、Sheets、ComfyUI、GitHub 这类演示）：先规划功能，写 `demo.yaml` 交互脚本，驱动真实浏览器（拟人鼠标、打字、平滑滚动）或 macOS 原生应用，合成带鼠标、点击水波纹、自动放大、高亮、按键提示和字幕的视频，并输出步骤截图与图文教程。登录态复用使用者自己的 Chrome，不录匿名页面，也不输入密码。与上面的 AIGC skill 互不依赖，单独加载 `visual-demo-making/SKILL.md` 即可。
+
 ## 作为 skill 使用
 
 把本仓库目录作为一个 skill 提供给支持 `SKILL.md` 的 agent；无需下载模型权重。普通用户可放进自己管理的技能目录。使用统一技能注册表的环境应通过其 adopt/link 工作流安装，避免出现多份源文件。
